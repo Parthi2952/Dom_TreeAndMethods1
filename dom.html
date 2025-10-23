@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>JavaScript DOM Example</title>
+</head>
+<body>
+
+  <h1 id="one">Hello</h1>
+  <h2 id="heading">Original Heading</h2>
+  <p id="para">This is the original paragraph text.</p>
+
+  
+  <button onclick="changeText()">Change Text</button>
+  <button onclick="changeStyle()">Change Style</button>
+
+  <script>
+   var two=(document.getElementById("one"));
+   console.log(two.textContent);
+   two.textContent="javascript";
+
+    function changeText() {
+      document.getElementById("heading").innerText = "Heading changed using getElementById!";
+    }
+
+    function changeStyle() {
+      let paragraph = document.getElementById("para");
+      paragraph.innerHTML = "The paragraph content has been updated!";
+      paragraph.style.color = "red";
+      paragraph.style.fontSize = "20px";
+    }
+  </script>
+
+</body>
+</html>
+
+
